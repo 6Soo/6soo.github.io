@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AX 업무 설계 마스킹판 포트폴리오 (ForwardThon 2026) | 6Soo</title>
+<meta name="description" content="운영팀·참여 기업 확인을 마친 ForwardThon 2026 마스킹판 포트폴리오 PDF 및 16장 슬라이드 뷰어입니다. 가상·합성 예시 기반으로 외부 전송 없이 동작합니다.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#viewer">슬라이드 뷰어로 바로 이동</a>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="home" href="../../index.html">&larr; 홈으로</a>
+    <span class="badge badge-approved">운영팀·기업 확인 마스킹판</span>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="hero">
+    <p class="eyebrow">AI 활용 · 마스킹 승인 포트폴리오</p>
+    <h1>AX 업무 설계 마스킹판 포트폴리오<br><span class="subtitle">ForwardThon 2026 · 용인공원 도우미 용용이</span></h1>
+    <p class="lede">
+      상담 근거 탐색(회사 지식)과 장례 행사 정산 대조(업무 방식)를 함께 설계한 AX 전략 발표 자료입니다.
+      이 페이지에는 <strong>포워드톤 운영팀과 참여 기업의 확인을 거쳐 외부 링크를 가린 최종 마스킹판 PDF(16쪽)</strong>만 담았습니다.
+    </p>
+    <p class="lede">
+      발표 안의 분석 수치는 운영팀이 행사용으로 만든 <strong>가상 자료</strong>에서 나온 값이며, 화면 목업은 모두 <strong>합성 예시</strong>입니다.
+      시연 영상과 행사 제출용 웹 목업은 주최 측 안내에 따라 대외 비공개를 유지합니다.
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="./forwardthon-portfolio-masked.pdf" target="_blank" rel="noopener noreferrer">마스킹판 PDF 새 탭에서 열기 ↗</a>
+      <a class="btn btn-ghost" href="./forwardthon-portfolio-masked.pdf" download="00325_forwardthon-pt_포트폴리오용.pdf">마스킹판 PDF 내려받기</a>
+    </div>
+    <ul class="hero-points">
+      <li>근거 우선 제시(원본·사본·사례 구분)와 조건 부족 시 추가 질의·흐름 시각화 UI를 설계했습니다.</li>
+      <li>AI가 먼저 대조·요약하고, 사람이 확인·확정하는 5종 상태 도장 기반 정산 대조 구조를 제안했습니다.</li>
+      <li>외부 API 호출이나 사내 시스템 연동 없이 브라우저 안에서 정적 슬라이드 이미지와 PDF만 안전하게 보여 줍니다.</li>
+    </ul>
+  </section>
+
+  <section class="panel" id="viewer" aria-labelledby="viewer-h">
+    <div class="panel-head viewer-head">
+      <div>
+        <h2 id="viewer-h">발표 자료 슬라이드 보기 (16장)</h2>
+        <p class="panel-sub" id="slideCaption">01 / 표지 — ForwardThon 2026 · 용인공원 AX 전략 (용용이)</p>
+      </div>
+      <div class="viewer-controls">
+        <button type="button" class="btn btn-ghost btn-sm" id="prevSlideBtn" aria-label="이전 슬라이드">&larr; 이전 장</button>
+        <span class="counter" id="slideCounter" aria-live="polite">1 / 16</span>
+        <button type="button" class="btn btn-primary btn-sm" id="nextSlideBtn" aria-label="다음 슬라이드">다음 장 &rarr;</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="toggleZoomBtn" aria-pressed="false">크게 보기</button>
+      </div>
+    </div>
+
+    <div class="stage" id="slideStage">
+      <img id="slideImg" src="./slides/slide-01.png" width="1280" height="720" alt="ForwardThon 2026 마스킹판 발표 자료 1쪽">
+    </div>
+
+    <div class="thumb-bar" aria-label="슬라이드 장 번호 선택">
+      <div class="slide-tabs" id="slideTabs" role="group" aria-label="슬라이드 번호"></div>
+      <p class="key-hint">키보드 좌우(&larr; / &rarr;) 화살표로도 장을 넘길 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="summary-h">
+    <div class="panel-head">
+      <h2 id="summary-h">설계 핵심 요약</h2>
+      <p class="panel-sub">마스킹판 PDF에 담긴 주요 설계 흐름과 운영 원칙입니다.</p>
+    </div>
+    <ol class="flow">
+      <li><span class="flow-no">1</span><b>근거 먼저 제시</b><span>상담 질문에 원본(요금·약관·단가표) &gt; 사본(안내 시트) &gt; 사례(상담 기록) 배지로 출처를 나누고, 자료가 다르면 확정을 미룹니다.</span></li>
+      <li><span class="flow-no">2</span><b>조건 확인 · 흐름 보기</b><span>고객 조건이 빠진 문의는 먼저 질문하고, 필요할 때만 근거&rarr;답변&rarr;안내 말 흐름을 그림으로 펼쳐 보여 줍니다.</span></li>
+      <li><span class="flow-no">3</span><b>정산 대조 · 5종 도장</b><span>행사 원장·입금·정산서를 대조해 AI는 계산하지 않고 원문 숫자와 설명 초안만 준비하며, 최종 확정은 사람이 버튼으로 처리합니다.</span></li>
+      <li><span class="flow-no">4</span><b>권한 · 도입 경계</b><span>열람 권한이 없는 자료는 답과 출처에 노출하지 않고, 기존 CRM(Salesforce)을 교체하지 않은 채 외부 지식 패널로 연결하는 단계를 제안했습니다.</span></li>
+    </ol>
+  </section>
+
+  <section class="panel panel-limit" aria-labelledby="limit-h">
+    <div class="panel-head">
+      <h2 id="limit-h">공개 범위 및 실제 구현과의 차이</h2>
+    </div>
+    <div class="limit-grid">
+      <div>
+        <h3>운영팀 확인 및 공개 승인 범위</h3>
+        <ul>
+          <li>포워드톤 운영팀과 참여 기업 확인을 거쳐 2026-12-17 최종 전달된 마스킹판 PDF(16쪽)만 공개합니다.</li>
+          <li>2·3쪽의 상담·안내 기준·업무·정산 수치는 운영팀이 행사용으로 제공한 <strong>가상 자료</strong>이며, UI 화면 목업은 <strong>합성 예시</strong>입니다.</li>
+          <li>16쪽에 있던 외부 시연 영상 주소와 이전 행사 웹 주소는 운영팀이 가린 판으로 교체했습니다.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>비공개 유지 및 정적 뷰어 한계</h3>
+        <ul>
+          <li>음성 내레이션이 들어간 시연 영상(MP4)과 기존 행사 제출용 배포 사이트는 주최 측 요청에 따라 비공개 상태를 유지합니다.</li>
+          <li>이 화면은 정적 PDF·슬라이드 이미지 뷰어로만 동작하며, 외부 AI API 호출·실제 사내 연동·데이터 저장을 하지 않습니다.</li>
+          <li>성과 지표와 도입 순서는 초기 기준값 측정을 위한 설계 제안이며, 실측된 운영 효과가 아닙니다.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p><a href="../../index.html">&larr; 홈으로 돌아가기</a> · <a href="../../projects.html">전체 프로젝트 목록</a></p>
+    <p class="foot-note">운영팀·참여 기업 확인 마스킹판 포트폴리오 자료 · 행사용 가상 자료 및 합성 예시 포함 · 외부 전송 없음.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -6,6 +6,7 @@ const editorial={
   'booking':['예약과 입금 정산','예약·입금·대장용 명단을 연결합니다. 입금 기록이 바뀌면 미수 잔액과 그룹별 정산 상태가 함께 갱신됩니다.',['Next.js','TypeScript','Turso']],
   'ledger':['비용 분류와 장부 자동화','카드 내역을 규칙으로 분류하고, 중복 입력과 규칙 충돌을 확인합니다. 분류 결과가 장부 집계로 이어집니다.',['Python','SQLite','Apps Script']],
   'trip-planner':['AI 일정 설계와 상품 견적','생성 요청·검증·수정·버전 관리를 상품 견적까지 연결하는 흐름입니다. 모델 호출 없이 규칙으로 동작하는 데모입니다.',['FastAPI','React','PostgreSQL']],
+  'ax-workdesk-proposal':['AX 업무 설계 마스킹판 (ForwardThon)','운영팀과 참여 기업 확인을 마친 마스킹판 포트폴리오 PDF입니다. 상담 근거 탐색과 정산 대조 설계 구성을 16장 슬라이드 뷰어와 PDF 원본으로 확인할 수 있습니다.',['AI 워크플로우','마스킹판 PDF','업무 설계']],
   'bus-seats':['일정 분석과 좌석 배정','붙여넣은 일정 문구를 구조화하고, 차량의 좌석을 배정합니다. 원문 입력과 운영 화면을 한 흐름으로 연결합니다.',['JavaScript','HTML','CSS']],
   'message-workflow':['메신저 업무 지시 처리','비정형 메시지를 업무 항목으로 정리하고 승인 후 라우팅하는 흐름입니다. 실제 메시지를 발송하지 않습니다.',['Python','SQLite','Android']],
   'insurance-workflow':['보험 명단 검증','가입 명단의 입력을 검증하고 민감정보를 가리는 업무 흐름입니다. 보험 가입과 외부 전송은 실행하지 않습니다.',['Python','FastAPI','Playwright']],
@@ -29,8 +30,9 @@ function render(){
     const [tint,accent]=styles[p.category]||styles['업무 자동화'];card.style.setProperty('--tint',tint);card.style.setProperty('--accent',accent);
     const content=el('div',undefined,'card-content');const top=el('div',undefined,'card-top');top.append(el('span',p.category,'category'),el('span',String(projects.indexOf(p)+1).padStart(2,'0'),'project-index'));content.append(top,el('h3',title),el('p',summary));
     const tags=el('div',undefined,'tags');for(const tag of stack)tags.append(el('span',tag,'tag'));content.append(tags);
-    const bottom=el('div',undefined,'card-bottom');const label=p.slug==='document-workflow'?'가상 데이터 · 신규 컨셉':p.slug==='agent-workspace'?'가상 데이터 · 연동 사례':'가상 데이터 · 체험형 데모';
-    bottom.append(el('span',label));const link=el('a','데모 체험하기');link.href=`demos/${p.slug}/`;link.setAttribute('aria-label',`${title} 데모 체험하기`);bottom.append(link);content.append(bottom);card.append(content);grid.append(card);
+    const bottom=el('div',undefined,'card-bottom');const label=p.slug==='document-workflow'?'가상 데이터 · 신규 컨셉':p.slug==='agent-workspace'?'가상 데이터 · 연동 사례':p.slug==='ax-workdesk-proposal'?'마스킹 승인 · 발표 자료 PDF':'가상 데이터 · 체험형 데모';
+    const ctaText=p.slug==='ax-workdesk-proposal'?'자료 보기':'데모 체험하기';
+    bottom.append(el('span',label));const link=el('a',ctaText);link.href=`demos/${p.slug}/`;link.setAttribute('aria-label',`${title} ${ctaText}`);bottom.append(link);content.append(bottom);card.append(content);grid.append(card);
   }
 }
 async function init(){
